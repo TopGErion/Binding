@@ -1,0 +1,70 @@
+lift cutszene wie man hoch fährt 
+menü auswahl characktere ein kreis (ruderer(sperma, ulti: Schwarzer Strahl), pucher(candy pistole, ulti: ruderer mama bang), pinzer(vape schießen, ulti: nimmt ein freund und wirft ihn),steiner(joints, ulti: rießen zug ganze raum wolke ), haxhaj(), auer(),gutjahr.A(),gutjahr.S(), kern())
+
+menü the binding of itlab final edition
+vfx und sfx erstellen
+
+
+prompt für spirites;
+
+Create a high-quality 2D character animation sprite sheet for a top-down roguelike video game called "The Binding of ITLAB – Final Edition", inspired by the art style of The Binding of Isaac.
+
+Use the uploaded character image as the main visual reference. Preserve the character's original appearance, hairstyle, facial features, clothing, accessories, body proportions and colors.
+
+**Art Style:**
+- Hand-drawn 2D cartoon style.
+- Thick, dark outlines.
+- Chibi proportions with a large head and small body.
+- Detailed shading and consistent lighting.
+- Expressive facial animations.
+- Consistent character design across every frame.
+
+**Sprite Sheet Layout:**
+
+Organize the sprite sheet into four directional columns:
+- FRONT (DOWN)
+- LEFT
+- RIGHT
+- BACK (UP)
+
+Divide the sprite sheet into three animation sections:
+
+**1. IDLE (LOOP) – 4 frames per direction**
+- Subtle breathing animation.
+- Small natural body movements.
+- Smooth transition between frames.
+- Seamless animation loop.
+
+**2. WALK (LOOP) – 8 frames per direction**
+- Natural walking cycle.
+- Alternating leg and arm movements.
+- Subtle head and body movement.
+- Smooth and seamless animation loop.
+- The character stays centered in each frame.
+
+**3. ATTACK (SHOOT) – 5 frames per direction**
+- Frame 1: Normal starting position.
+- Frame 2: Preparing the attack.
+- Frame 3: Raising the character's weapon or preparing their special ability.
+- Frame 4: Performing the shooting or attack motion.
+- Frame 5: Returning to the normal position.
+
+Adapt the attack animation to the individual character's weapon, accessory or special ability. The attack must correctly face the selected direction.
+
+**Technical Requirements:**
+- Exactly 68 individual animation frames.
+- All four viewing directions must be included.
+- Every sprite must have the same scale and consistent proportions.
+- Use equally sized sprite cells with consistent spacing.
+- Keep the character centered and aligned at the feet.
+- No overlapping or cropped sprites.
+- Transparent background.
+- No ground shadows.
+- No smoke, bullets, projectiles, particles or visual attack effects.
+- All attack effects will be implemented separately inside the game engine.
+
+**Presentation:**
+
+Arrange everything in a clean, professional animation overview with clearly separated sections, directional headings and numbered animation frames. Use a dark interface-style layout similar to a professional game development sprite sheet reference.
+
+Maintain the exact same visual quality and character identity throughout the entire sprite sheet. Do not redesign the uploaded character.
