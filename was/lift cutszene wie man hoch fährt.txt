@@ -1,5 +1,5 @@
 lift cutszene wie man hoch fährt 
-menü auswahl characktere ein kreis (ruderer(sperma, ulti: Schwarzer Strahl), pucher(candy pistole, ulti: ruderer mama bang), pinzer(vape schießen, ulti: nimmt ein freund und wirft ihn),steiner(joints, ulti: rießen zug ganze raum wolke ), haxhaj(), auer(),gutjahr.A(),gutjahr.S(), kern())
+menü auswahl characktere ein kreis (ruderer(sperma, ulti: Schwarzer Strahl), pucher(candy pistole, ulti: ruderer mama bang), pinzer(vape schießen, ulti: nimmt ein freund und wirft ihn),steiner(joints, ulti: rießen zug ganze raum wolke ), haxhaj(), auer(etwas explosiv(rpg, granatenwerfer, chanaling), ult: panzer),gutjahr.A(),gutjahr.S(), kern())
 
 menü the binding of itlab final edition
 vfx und sfx erstellen
